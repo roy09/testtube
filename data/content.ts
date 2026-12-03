@@ -281,19 +281,20 @@ export const trainingContent: {
         "A free session on the safer recruitment mistakes that can cost you at an Ofsted inspection, and how to avoid them.",
       registerUrl: "https://forms.gle/DcKRYoc6g6h1R3Df6",
     },
-    {
-      title: "Ofsted-compliant safer recruitment and HR files",
-      date: "2027-01-19",
-      time: "10:00–12:00 (UK time)",
-      format: "Online",
-      price: "£65 per person (early bird £55 if you register by 11 January)",
-      description:
-        "For managers who want to understand what Ofsted looks for in safer recruitment, and which HR files you should have ready before an inspection.",
-      tickets: [
-        { label: "Book early bird – £55", url: "https://buy.stripe.com/8x214gf5X0D35qo9vK38402", availableUntil: "2027-01-11" },
-        { label: "Book – £65", url: "https://buy.stripe.com/dRm4gs7DvbhHdWU4bq38401" },
-      ],
-    },
+    // Unpublished for now (December 2026); remove the // to show it again.
+    // {
+    //   title: "Ofsted-compliant safer recruitment and HR files",
+    //   date: "2027-01-19",
+    //   time: "10:00–12:00 (UK time)",
+    //   format: "Online",
+    //   price: "£65 per person (early bird £55 if you register by 11 January)",
+    //   description:
+    //     "For managers who want to understand what Ofsted looks for in safer recruitment, and which HR files you should have ready before an inspection.",
+    //   tickets: [
+    //     { label: "Book early bird – £55", url: "https://buy.stripe.com/8x214gf5X0D35qo9vK38402", availableUntil: "2027-01-11" },
+    //     { label: "Book – £65", url: "https://buy.stripe.com/dRm4gs7DvbhHdWU4bq38401" },
+    //   ],
+    // },
     // {
     //   title: "Running fair workplace investigations",
     //   date: "2027-01-20",
